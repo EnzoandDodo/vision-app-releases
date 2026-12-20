@@ -2,14 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.46（2026-12-21 00:54）
+## 最新版：0.9.47（2026-12-21 01:01）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v146/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v147/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+• 修正：更新下載完成、跳出「要更新這個應用程式嗎？」時，上方的藍色「有新版本」橫幅不再出現
 • 新功能：🗣️ 說話下指令（打開「鸚鵡改成 AI 回覆」後）
   － 原本手勢能做的事，現在用說的也可以：「放大／zoom in」「縮小／zoom out」「回到一倍」「拍照」「開始錄影」「停止錄影」「切換鏡頭」「你看到什麼」「現在幾點」「電量多少」「叫家人過來」「安靜」「暫停警報」……
   － 已經在錄影時說「開始錄影」會告訴你「已經在錄影了」，不會停掉
