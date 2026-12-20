@@ -2,14 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.62（2026-12-21 02:12）
+## 最新版：0.9.63（2026-12-21 02:24）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v162/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v163/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+• 聲紋：聽聲音認出是爸爸還是媽媽在說話。登記的家人單獨在鏡頭前說話時會學他的聲音，學 3 句後不在鏡頭前也認得出，字幕會寫「爸爸：…」，助理也知道是誰說的（記住的事記到對的人）。全部在手機上，聲音和聲紋都不上傳；第一次用會下載約 28 MB。設定 → 聲音辨識 →「家人的聲紋」可以查看、刪除
 • 助理的記憶：家人在鏡頭前說「記住我喜歡喝無糖咖啡」，助理就記住；之後問「我喜歡喝什麼」會照記憶回答，說「忘掉咖啡的事」可以刪。每個人各自一份，只存在手機；只有那個人在鏡頭前時才把他的記憶送給雲端 AI。設定 → 聲音辨識 →「🧠 助理的記憶」可以查看、刪除
 • 助理可以用說的改名字：「你改名叫小美」「以後叫你阿福」，它會回「好，以後叫我小美」，之後叫新名字就是在跟它說話
 • 網頁版：台灣腔女聲改成預設打開（iPhone／iPad 也是），開網頁後自動載入；不想用可以在設定 → 語音播報關掉
