@@ -2,15 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.59（2026-12-21 01:56）
+## 最新版：0.9.60（2026-12-21 02:01）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v159/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v160/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
-• 網頁版：台灣腔女聲改成預設打開（iPhone／iPad 除外），開網頁後自動載入；不想用可以在設定 → 語音播報關掉
+• 網頁版：台灣腔女聲改成預設打開（iPhone／iPad 也是），開網頁後自動載入；不想用可以在設定 → 語音播報關掉
 • 雲端 AI 改成 Groq 優先、Gemini 備用：Groq 失敗才換 Gemini，下一句還是先試 Groq
 • 設定最下方新增「回到預設值」，和「檢查更新」「關閉」排在同一排；回到預設值會保留登記的家人、寵物、房間、錄影、下載的模型、推播頻道和位置
 • 開 App 時一律自動檢查更新（移除「開 App 時自動檢查更新」開關）
