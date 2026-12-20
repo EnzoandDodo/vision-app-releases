@@ -2,14 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.61（2026-12-21 02:05）
+## 最新版：0.9.62（2026-12-21 02:12）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v161/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v162/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+• 助理的記憶：家人在鏡頭前說「記住我喜歡喝無糖咖啡」，助理就記住；之後問「我喜歡喝什麼」會照記憶回答，說「忘掉咖啡的事」可以刪。每個人各自一份，只存在手機；只有那個人在鏡頭前時才把他的記憶送給雲端 AI。設定 → 聲音辨識 →「🧠 助理的記憶」可以查看、刪除
 • 助理可以用說的改名字：「你改名叫小美」「以後叫你阿福」，它會回「好，以後叫我小美」，之後叫新名字就是在跟它說話
 • 網頁版：台灣腔女聲改成預設打開（iPhone／iPad 也是），開網頁後自動載入；不想用可以在設定 → 語音播報關掉
 • 雲端 AI 改成 Groq 優先、Gemini 備用：Groq 失敗才換 Gemini，下一句還是先試 Groq
