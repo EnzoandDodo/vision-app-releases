@@ -2,14 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.64（2026-12-21 02:40）
+## 最新版：0.9.65（2026-12-21 02:42）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v164/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v165/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+• 🛎️ 商店模式：客人來的時候說「歡迎光臨」，離開的時候說「謝謝光臨」（設定 → 語音播報打開，預設關閉；也可以用說的「打開商店模式」）。登記的家人（店員）被認出時不算客人
 • 可以用說的調亮度（曝光）：「畫面太暗，調亮一點」「調暗一點」「亮度回到自動」；手勢也可以設定成調亮、調暗（設定 → 設定手勢動作）
 • 「背景監看」預設關閉（之前打開過的也先關掉一次，要用再到設定打開）
 • 網頁版：iPhone／iPad 也能用聲紋（不用開字幕）：只下載約 29 MB，認出是誰在說話時畫面顯示「🎙️ 爸爸在說話」；電腦和 Android 沒開字幕時也一樣
