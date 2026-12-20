@@ -2,14 +2,16 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.52（2026-12-21 01:19）
+## 最新版：0.9.53（2026-12-21 01:24）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v152/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v153/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+• 助理能用說的改設定：「打開省電模式」「不要再打招呼了」「關掉陌生人警報」「我要用手勢」…設定裡的開關大多都可以；關掉警報這類保護功能時，要家人在鏡頭前說
+• 助理能幫忙找東西：「幫我找鑰匙」會先說上次在哪裡看到，再開始找；「這裡是廚房」會設定目前位置
 • 問助理「你看到什麼」：先提醒危險物品，再念家人名字、陌生人、寵物和最大的幾樣東西（最多 5 種），也說在哪個房間；手勢「唸出看到什麼」也一樣
 • 問助理「你會做什麼／有什麼功能」：會介紹自己能聊天、回答問題，和能用說的控制哪些事
 • 雲端 AI：開關下方新增「切換到下一個雲端 AI」按鈕（測試下一個，成功的就記住）；可以改助理的名字（預設「小鸚」）
