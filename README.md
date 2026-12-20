@@ -2,14 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.48（2026-12-21 01:03）
+## 最新版：0.9.49（2026-12-21 01:04）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v148/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v149/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+• 設定 → 聲音辨識：AI 回覆開關正下方顯示目前的雲端 AI、模型和最後一次的狀態
 • 改變：AI 回覆只用內建的免費雲端 AI，設定裡不用（也不能）選 AI、填金鑰
   － 記住上一次成功的 AI（Gemini 或 Groq），下次先用它；失敗就自動換另一個，都失敗才重複聽到的話
 • 修正：更新下載完成、跳出「要更新這個應用程式嗎？」時，上方的藍色「有新版本」橫幅不再出現
