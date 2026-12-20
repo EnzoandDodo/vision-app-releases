@@ -2,19 +2,20 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.43（2026-12-21 00:37）
+## 最新版：0.9.44（2026-12-21 00:48）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v143/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v144/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
-• 新功能：🤖 鸚鵡 AI 回覆（預設關閉；設定 → 聲音辨識 → 鸚鵡改成 AI 回覆）
-  － 不再照念，而是讓 AI（Claude）判斷要不要回、回什麼：有人在跟它說話（叫它、問問題、打招呼）才回，家人聊天、電視聲音就不出聲
-  － 回覆很短，用語音播報的聲音念出來；記得剛剛聊的內容，安靜 5 分鐘就忘掉
-  － 要連網、要填自己的 Anthropic API 金鑰（console.anthropic.com 申請），費用由金鑰的帳號支付
-  － 隱私：只送出字幕文字、時間、目前位置；不送聲音、畫面、人臉、家人名字
+• 改變：🤖 鸚鵡 AI 回覆改用免費的 AI（Google Gemini 或 Groq），不再用要付費的 Claude
+  － 設定 → 聲音辨識 → 鸚鵡改成 AI 回覆：選 Gemini 或 Groq，填免費的 API 金鑰（Gemini：aistudio.google.com；Groq：console.groq.com）
+  － AI 判斷要不要回、回什麼：有人在跟它說話才回，家人聊天、電視聲音就不出聲；回覆很短，用語音念出來
+  － 免費版有每分鐘、每天的次數限制，用完會暫停到隔天；模型名稱可以在設定裡改
+  － 隱私：只送出字幕文字、時間、目前位置；不送聲音、畫面、人臉、家人名字。Gemini 免費版的內容 Google 可能拿去改進產品
+  － 之前填的 Claude 金鑰會自動刪除
 • 新功能：🦜 鸚鵡模式（預設關閉；設定 → 聲音辨識 → 鸚鵡模式）
   － 每說完一句，就用語音念一遍聽到的話（用說話字幕辨識，中英粵日韓都可以）
   － 手機自己在念的時候不聽，不會一直重複自己；要等它念完再說下一句
