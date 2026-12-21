@@ -2,14 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.94（2026-12-21 14:38）
+## 最新版：0.9.95（2026-12-21 14:47）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v194/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v195/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+• 🔍 介紹簡報的說明卡片點一下會飛到畫面中間放大兩倍、背景模糊，點卡片外任何地方飛回去
 • 🦜 鸚鵡更有個性：可以閒聊（誇牠可愛、問名字、唱歌、講笑話）、戳牠會叫會跳、連戳三下唱歌，閒著會東張西望、理羽毛；有人走過來會主動招攬（說「不要招攬」關掉）；說「說英文／日本語／한국어」或直接講英文就換語言，「說中文」換回來
 • 👆 介紹簡報的說明頁：點說明卡片不會換頁，點畫面外返回總覽
 • 🎙️ 鸚鵡念的時候聽到比較長的說話聲會自動暫停，說「請重複」，再照客人重講的指令做；說「繼續」從暫停那句接著講
