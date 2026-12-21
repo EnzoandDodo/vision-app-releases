@@ -2,9 +2,9 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.78（2026-12-21 12:23）
+## 最新版：0.9.79（2026-12-21 12:26）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v178/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v179/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
