@@ -2,14 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.102（2026-12-21 15:57）
+## 最新版：0.9.103（2026-12-21 16:11）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v202/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v203/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+簡報：放大卡片時鸚鵡和對話框在最上層不模糊；說明頁小卡標號碼，說「3 號」「第三個」就放大；鸚鵡說話時也聽這一頁的卡片主題和號碼；移除全螢幕按鈕，任何觸控都會進全螢幕
 簡報改成樹狀：總覽（八大類）沒有下一頁、不能往後滑；類別頁的上一頁／下一頁／左右滑都是返回總覽，不會跳到下一類
 簡報：說小功能名字（例如「排隊叫號」）卡片飛到中間放大、背景模糊並念說明；說「上一頁／退出」只關卡片；路徑光圈只亮最近看的一張
 • 🎙️ 介紹簡報：螢幕不會變暗休眠；語音辨識更穩，停掉會自己重開，手機要點一下才肯聽時會顯示「👆 點我繼續聽」；問 AI 超過 15 秒沒回就放棄，不會卡住
