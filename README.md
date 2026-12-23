@@ -2,14 +2,15 @@
 
 這裡放 VisionApp 的安裝檔、網頁版網址和更新說明，由雲端編譯自動發佈（程式碼在私人 repo）。
 
-## 最新版：0.9.106（2026-12-22 15:55）
+## 最新版：0.9.107（2026-12-23 13:32）
 
-- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v206/VisionApp.apk)（或右邊的 Releases → 最新版）
+- **Android**：[下載 VisionApp.apk](https://github.com/EnzoandDodo/vision-app-releases/releases/download/v207/VisionApp.apk)（或右邊的 Releases → 最新版）
 - **iPhone／電腦（網頁版）**：https://vision-app-pwa.pages.dev　iPhone 用 Safari 打開，再「加入主畫面」比較穩
 - App 內建「檢查更新」，有新版會自動提示；只保留最近 3 版
 
 ## 這一版的更新
 
+簡報：新增「📄 說明檔」，可載入 Markdown（.md）檔（按鈕選檔、拖進畫面或網址 ?md=），一節一頁顯示、可念、AI 回答時也參考；說「打開說明檔／下一頁／上一頁／念這一頁／第幾節／關閉」
 簡報：英文（韓文）模式聽到中文自動切回中文並執行；英文辨識連續兩次聽不清楚（可能是中文）也切回中文
 簡報：說明頁說「3」「第三」「第三項」都打開第三張卡；卡片展開時說「下一頁」也是回上一層；中文模式聽得懂英文指令（back、next、number three、card five、stop、skip…）翻成中文指令執行
 簡報：放大卡片時鸚鵡和對話框在最上層不模糊；說明頁小卡標號碼，說「3 號」「第三個」就放大；鸚鵡說話時也聽這一頁的卡片主題和號碼；移除全螢幕按鈕，任何觸控都會進全螢幕
